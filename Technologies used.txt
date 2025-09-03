@@ -1,0 +1,7 @@
+Technologies used
+1) Spring boot
+2) JPA (Hibernate) 
+3) MySQL
+4) IntelliJ
+5) Thymeleaf
+6) Bootstrap
